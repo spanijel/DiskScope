@@ -1,0 +1,468 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000001 /* DiskScopeApp.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DiskScopeApp.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000002 /* BrowserModel.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BrowserModel.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000003 /* Scanner.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Scanner.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000004 /* VolumeDiscovery.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = VolumeDiscovery.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000005 /* SSHScanner.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SSHScanner.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000006 /* DiskScopeTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DiskScopeTests.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000007 /* DiskScopeUITests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DiskScopeUITests.swift;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000008 /* Assets.xcassets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000009 /* remote_scan.py */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.script.python;
+			path = remote_scan.py;
+			sourceTree = "<group>";
+		};
+
+		00000000000000000000000A /* README.md */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = net.daringfireball.markdown;
+			path = README.md;
+			sourceTree = "<group>";
+		};
+
+		00000000000000000000000B /* DiskScope.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			path = DiskScope.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		00000000000000000000000C /* DiskScopeTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			path = DiskScopeTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		00000000000000000000000D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* DiskScopeApp.swift */,
+				000000000000000000000002 /* BrowserModel.swift */,
+				000000000000000000000003 /* Scanner.swift */,
+				000000000000000000000004 /* VolumeDiscovery.swift */,
+				000000000000000000000005 /* SSHScanner.swift */,
+				000000000000000000000008 /* Assets.xcassets */,
+				000000000000000000000009 /* remote_scan.py */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+
+		00000000000000000000000E /* DiskScopeUITests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			path = DiskScopeUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		00000000000000000000000F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* DiskScopeTests.swift */,
+				000000000000000000000007 /* DiskScopeUITests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* DiskScope.app */,
+				00000000000000000000000C /* DiskScopeTests.xctest */,
+				00000000000000000000000E /* DiskScopeUITests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000011 /* Main Group */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000D /* Sources */,
+				00000000000000000000000F /* Tests */,
+				00000000000000000000000A /* README.md */,
+				000000000000000000000010 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		000000000000000000000012 /* DiskScopeApp.swift in App Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000001 /* DiskScopeApp.swift */;
+		};
+
+		000000000000000000000013 /* BrowserModel.swift in App Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000002 /* BrowserModel.swift */;
+		};
+
+		000000000000000000000014 /* Scanner.swift in App Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000003 /* Scanner.swift */;
+		};
+
+		000000000000000000000015 /* VolumeDiscovery.swift in App Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000004 /* VolumeDiscovery.swift */;
+		};
+
+		000000000000000000000016 /* SSHScanner.swift in App Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000005 /* SSHScanner.swift */;
+		};
+
+		000000000000000000000017 /* App Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000012 /* DiskScopeApp.swift in App Sources */,
+				000000000000000000000013 /* BrowserModel.swift in App Sources */,
+				000000000000000000000014 /* Scanner.swift in App Sources */,
+				000000000000000000000015 /* VolumeDiscovery.swift in App Sources */,
+				000000000000000000000016 /* SSHScanner.swift in App Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		000000000000000000000018 /* Assets.xcassets in App Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000008 /* Assets.xcassets */;
+		};
+
+		000000000000000000000019 /* remote_scan.py in App Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000009 /* remote_scan.py */;
+		};
+
+		00000000000000000000001A /* App Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000018 /* Assets.xcassets in App Resources */,
+				000000000000000000000019 /* remote_scan.py in App Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		00000000000000000000001B /* DiskScopeTests.swift in Test Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000006 /* DiskScopeTests.swift */;
+		};
+
+		00000000000000000000001C /* Test Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001B /* DiskScopeTests.swift in Test Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		00000000000000000000001D /* DiskScopeUITests.swift in UI Test Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000007 /* DiskScopeUITests.swift */;
+		};
+
+		00000000000000000000001E /* UI Test Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001D /* DiskScopeUITests.swift in UI Test Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		00000000000000000000001F /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+
+		000000000000000000000020 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+
+		000000000000000000000021 /* Project Configuration */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001F /* Project Debug */,
+				000000000000000000000020 /* Project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		000000000000000000000022 /* App Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = local.diskscope.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+
+		000000000000000000000023 /* App Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = local.diskscope.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+
+		000000000000000000000024 /* App Configuration */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000022 /* App Debug */,
+				000000000000000000000023 /* App Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		000000000000000000000025 /* Tests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.diskscope.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiskScope.app/Contents/MacOS/DiskScope";
+			};
+			name = Debug;
+		};
+
+		000000000000000000000026 /* Tests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.diskscope.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiskScope.app/Contents/MacOS/DiskScope";
+			};
+			name = Release;
+		};
+
+		000000000000000000000027 /* Tests Configuration */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000025 /* Tests Debug */,
+				000000000000000000000026 /* Tests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		000000000000000000000028 /* UI Tests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.diskscope.ui-tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = DiskScope;
+			};
+			name = Debug;
+		};
+
+		000000000000000000000029 /* UI Tests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.diskscope.ui-tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = DiskScope;
+			};
+			name = Release;
+		};
+
+		00000000000000000000002A /* UI Tests Configuration */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000028 /* UI Tests Debug */,
+				000000000000000000000029 /* UI Tests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		00000000000000000000002F /* App Proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00000000000000000000002B /* Project */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000002C;
+			remoteInfo = DiskScope;
+		};
+
+		000000000000000000000030 /* App Dependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000002C /* DiskScope */;
+			targetProxy = 00000000000000000000002F /* App Proxy */;
+		};
+
+		00000000000000000000002C /* DiskScope */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000024 /* App Configuration */;
+			buildPhases = (
+				000000000000000000000017 /* App Sources */,
+				00000000000000000000001A /* App Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = DiskScope;
+			productName = DiskScope;
+			productReference = 00000000000000000000000B /* DiskScope.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+		00000000000000000000002D /* DiskScopeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000027 /* Tests Configuration */;
+			buildPhases = (
+				00000000000000000000001C /* Test Sources */,
+			);
+			buildRules = ();
+			dependencies = (
+				000000000000000000000030 /* App Dependency */,
+			);
+			name = DiskScopeTests;
+			productName = DiskScopeTests;
+			productReference = 00000000000000000000000C /* DiskScopeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+
+		00000000000000000000002E /* DiskScopeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000002A /* UI Tests Configuration */;
+			buildPhases = (
+				00000000000000000000001E /* UI Test Sources */,
+			);
+			buildRules = ();
+			dependencies = (
+				000000000000000000000030 /* App Dependency */,
+			);
+			name = DiskScopeUITests;
+			productName = DiskScopeUITests;
+			productReference = 00000000000000000000000E /* DiskScopeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+
+		00000000000000000000002B /* Project */ = {
+			isa = PBXProject;
+			buildConfigurationList = 000000000000000000000021 /* Project Configuration */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000011 /* Main Group */;
+			productRefGroup = 000000000000000000000010 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000002C /* DiskScope */,
+				00000000000000000000002D /* DiskScopeTests */,
+				00000000000000000000002E /* DiskScopeUITests */,
+			);
+		};
+	};
+	rootObject = 00000000000000000000002B;
+}
